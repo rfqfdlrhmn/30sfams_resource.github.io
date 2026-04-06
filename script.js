@@ -19,7 +19,7 @@ const items = [
   },
   {
     id: "w2",
-    name: "Ammo-50 (x20)",
+    name: "Ammo-50",
     price: 1300,
     tag: "ammo",
     imageUrl: "assets/ammo/ammo-50.png"
@@ -47,7 +47,7 @@ const items = [
   },
   {
     id: "w8",
-    name: "ammo 9mm (x40)",
+    name: "ammo 9mm",
     price: 2600,
     tag: "ammo",
     imageUrl: "assets/ammo/ammo-9.png"
