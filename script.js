@@ -27,7 +27,7 @@ const items = [
   {
     id: "w3_blue",
     name: "Vest Biru",
-    price: 2600,
+    price: 3000,
     tag: "guard",
     imageUrl: "assets/vest/Biru.png"
   },
@@ -48,7 +48,7 @@ const items = [
   {
     id: "w8",
     name: "ammo 9mm",
-    price: 2600,
+    price: 4600,
     tag: "ammo",
     imageUrl: "assets/ammo/ammo-9.png"
   },
