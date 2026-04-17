@@ -41,14 +41,14 @@ const items = [
   {
     id: "w4",
     name: "Micro SMG",
-    price: 30000,
+    price: 31000,
     tag: "class2",
     imageUrl: "assets/weapons/weapon_microsmg.png"
   },
   {
     id: "w8",
     name: "ammo 9mm",
-    price: 4600,
+    price: 4200,
     tag: "ammo",
     imageUrl: "assets/ammo/ammo-9.png"
   },
@@ -62,7 +62,7 @@ const items = [
   {
     id: "w10",
     name: "X17 / Glock",
-    price: 32500,
+    price: 35000,
     tag: "class1",
     imageUrl: "assets/weapons/weapon_pistolxm3.png"
   },
@@ -76,14 +76,14 @@ const items = [
   {
     id: "w12",
     name: "Mini SMG",
-    price: 30000,
+    price: 32000,
     tag: "class2",
     imageUrl: "assets/weapons/weapon_minismg.png"
   },
   {
     id: "w13",
     name: "SMG",
-    price: 39000,
+    price: 40000,
     tag: "class2",
     imageUrl: "assets/weapons/weapon_smg.png"
   },
@@ -104,14 +104,14 @@ const items = [
   {
     id: "w16",
     name: "Virtus",
-    price: 227500,
+    price: 230000,
     tag: "class3",
     imageUrl: "assets/weapons/weapon_carbinerifle_mk2.png"
   },
   {
     id: "w17",
     name: "Assault Rifle",
-    price: 195000,
+    price: 200000,
     tag: "class3",
     imageUrl: "assets/weapons/weapon_assaultrifle.png"
   },
